@@ -74,8 +74,6 @@ Compliance check + ranking     -> Nepal Gazette discharge standards, multi-objec
 ```bash
 git clone https://github.com/stellarsagex/Nepal-Industrial-Waste-Water-Treatment-Tool.git
 cd Nepal-Industrial-Waste-Water-Treatment-Tool
-pip install -r requirements.txt     # [INSERT: confirm file name / dependencies]
-python [INSERT entry-point script]  # [INSERT: how to choose an industry / influent]
 ```
 
 
